@@ -2,7 +2,7 @@
 - 👀 I'm Frontent developer
 - 🌱 I’m currently learnin sa React, JS
 - 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...@adiletg.844@gmail.com
+- 📫 How to reach me ...@adiletg844@gmail.com
 
 <!---
 AdiletG/AdiletG is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
