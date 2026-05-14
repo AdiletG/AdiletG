@@ -1,10 +1,9 @@
-- 👋 Hi, I’m @AdiletG
-- 👀 I'm Frontent developer
-- 🌱 I’m currently learnin sa React, JS
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...@adiletg844@gmail.com
+# 👋 Привет, я Адилет!
 
-<!---
-AdiletG/AdiletG is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### 💻 Frontend & Backend Explorer
+Я — разработчик, который начинал с фронтенда, но сейчас активно погружаюсь в мир бэкенд-разработки на Java.
+
+*   **👀 Интересы:** Создание отзывчивых интерфейсов и построение надежной логики на стороне сервера.
+*   **🌱 Сейчас изучаю:** Продвинутый **React**, экосистему **Spring (Boot, Data)** и управление базами данных (**PostgreSQL**, **Liquibase**).
+*   **💞️ Коллаборация:** Буду рад поучаствовать в Open Source проектах или интересных пет-проектах на JS/React или Java.
+*   **📫 Связь:** Пишите мне на [adilet.gainazarov11@gmail.com]
